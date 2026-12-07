@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-sqlite3" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_sqlite3-{{ version }}.tar.gz
-  sha256: 1382914337cde3c24988b521f9af34f0f16306285b8fe6368ee1bf2e0fcadf7d
+  sha256: 304c1fa87ea31c87683d44bb882d109a9d0aaa4ba6a7d844149e5f1ccb936fd8
 
 build:
   noarch: python
@@ -22,8 +22,8 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation-dbapi ==0.66b3
-    - opentelemetry-instrumentation ==0.66b3
+    - opentelemetry-instrumentation-dbapi ==0.67b1
+    - opentelemetry-instrumentation ==0.67b1
 
 test:
   imports:
